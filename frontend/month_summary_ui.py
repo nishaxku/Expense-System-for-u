@@ -3,7 +3,7 @@ import streamlit as st
 import requests
 import pandas as pd
 
-API_URL = "https://expense-system-for-u.onrender.com"
+API_URL = "https://expense-system-for-u-1.onrender.com"
 
 
 def months_tab():

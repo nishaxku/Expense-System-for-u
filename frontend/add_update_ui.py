@@ -3,7 +3,7 @@ import streamlit as st
 from datetime import datetime
 import requests
 
-API_URL = "https://expense-system-for-u.onrender.com"
+API_URL = "https://expense-system-for-u-1.onrender.com"
 
 
 def add_update_tab():
