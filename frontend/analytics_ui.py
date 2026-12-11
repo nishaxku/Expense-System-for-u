@@ -4,7 +4,7 @@ from datetime import datetime
 import requests
 import pandas as pd
 
-API_URL = "http://127.0.0.1:8000"
+API_URL = "https://expense-system-for-u.onrender.com"
 
 
 def analytics_tab():
