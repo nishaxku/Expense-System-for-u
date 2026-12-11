@@ -18,9 +18,12 @@ def get_db_cursor(commit=False):
     try:
         connection = mysql.connector.connect(
             host=os.getenv("DB_HOST", "localhost"),
+            port=int(os.getenv("DB_PORT", 3306)),
             user=os.environ["DB_USER"],
             password=os.environ["DB_PASSWORD"],
-            database=os.getenv("DB_NAME", "expense_manager")
+            database=os.getenv("DB_NAME", "expense_manager"),
+            connection_timeout=10,
+            ssl_disabled=False
         )
 
         cursor = connection.cursor(dictionary=True)
